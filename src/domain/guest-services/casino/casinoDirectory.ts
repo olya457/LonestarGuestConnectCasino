@@ -1,0 +1,48 @@
+import type {CasinoZone} from '../models';
+
+export const casinoZones: CasinoZone[] = [
+  {
+    id: 'lone-star-tables',
+    name: 'Lone Star Tables',
+    category: 'Tables',
+    level: 'Main floor · East',
+    hours: 'Open 24 hours',
+    occupancy: 'Moderate',
+    minimumAge: '21+',
+    description: 'Blackjack, roulette and baccarat with live hosts and table guidance.',
+    marker: {latitude: 36.11518, longitude: -115.17242},
+  },
+  {
+    id: 'frontier-poker-room',
+    name: 'Frontier Poker Room',
+    category: 'Poker',
+    level: 'Level 2 · North',
+    hours: '10:00 AM – 04:00 AM',
+    occupancy: 'Quiet',
+    minimumAge: '21+',
+    description: 'Cash tables, scheduled tournaments and a quiet observation lounge.',
+    marker: {latitude: 36.11558, longitude: -115.1729},
+  },
+  {
+    id: 'neon-slots-gallery',
+    name: 'Neon Slots Gallery',
+    category: 'Slots',
+    level: 'Main floor · West',
+    hours: 'Open 24 hours',
+    occupancy: 'Busy',
+    minimumAge: '21+',
+    description: 'A navigable directory of slot zones, denominations and accessible machines.',
+    marker: {latitude: 36.11479, longitude: -115.17334},
+  },
+  {
+    id: 'event-stage',
+    name: 'Casino Event Stage',
+    category: 'Events',
+    level: 'Level 1 · Atrium',
+    hours: 'Events from 06:00 PM',
+    occupancy: 'Moderate',
+    minimumAge: '18+ event dependent',
+    description: 'Tournament registration, live announcements and evening entertainment.',
+    marker: {latitude: 36.11448, longitude: -115.17265},
+  },
+];
